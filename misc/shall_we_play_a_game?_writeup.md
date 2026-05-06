@@ -233,3 +233,4 @@ The flag is a reference to the film **WarGames (1983)**, where the AI character 
 - **Shellcode patterns are recognizable** — even without a disassembler, you can spot x86-64 XOR decode loops by looking for the opcode sequence `\x48\xc7\xc1` (mov rcx) followed by `\x80\x37\x80` (xor [rdi]).
 - **Split flags are common** — the flag was split across two separate offsets in the decoded data. Always concatenate all readable strings found and look for `jctf{` to identify the start.
 - **Pop culture references make great flag text** — recognizing *WarGames* would have hinted at the content of the flag even before fully decoding it.
+
