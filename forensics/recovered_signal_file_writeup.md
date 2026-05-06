@@ -1,7 +1,7 @@
 # Recovered Signal File — CTF Writeup
 
 **Challenge:** Recovered Signal File  
-**Category:** Forensics  
+**Category:** forensics  
 **Difficulty:** Easy  
 **Points:** 50  
 **Solves:** 235  
