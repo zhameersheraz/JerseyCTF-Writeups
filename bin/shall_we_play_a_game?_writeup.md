@@ -1,7 +1,7 @@
 # Shall We Play a Game? — JerseyCTF Writeup
 
 **Challenge:** Shall We Play a Game?  
-**Category:** misc  
+**Category:** bin  
 **Difficulty:** Hard  
 **Points:** 908  
 **Solves:** 81  
