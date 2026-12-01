@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/logo.png" width="88" alt="JerseyCTF">
+</div>
+
 # JerseyCTF Write-ups
 
 JerseyCTF is run by the NJIT Cyber Defence Team. Team seraphwn placed 42nd out of 398 teams in JerseyCTF VI.
@@ -8,7 +12,7 @@ JerseyCTF is run by the NJIT Cyber Defence Team. Team seraphwn placed 42nd out o
 
 ---
 
-![JerseyCTF VI scoreboard, team seraphwn](docs/jerseyctf-vi-scoreboard.png)
+![JerseyCTF VI scoreboard, team seraphwn](docs/jerseyctf-vi-scoreboard.webp)
 
 Team **seraphwn** placed **42nd out of 398 teams** with **11672 points**. The scoreboard was frozen on 19 April 2026. The four members scored Gushi 286, Sara_Chibif 1888, **zham 8604** and VitaminPee 894.
 
